@@ -18,6 +18,7 @@ body {
 
 .app { 
   max-width: 600px; 
+  width: 100%;
   margin: 0 auto; 
   padding-bottom: 80px; 
 }
@@ -76,8 +77,7 @@ main {
 .legende { 
   display: flex; 
   gap: 14px; 
-  margin-bottom: 
-  14px; 
+  margin-bottom: 14px; 
   font-size: 14px; 
 }
 
@@ -176,7 +176,7 @@ ul {
   cursor: pointer;
 }
 
-.bouton-choix[ aria-pressed='true' ] { 
+.bouton-choix[aria-pressed='true'] { 
   background: var(--noir); 
   color: var(--jaune); 
 }
@@ -241,5 +241,5 @@ button:focus-visible {
 }
 
 .bouton-choix:hover {
-  color: var(black);
+  color: var(--noir);
 }
