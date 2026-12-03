@@ -15,16 +15,20 @@ The React Compiler is not enabled on this template because of its impact on dev 
 
 If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
 
-AJoute ces lois sur mon site : 
+Commande : npm install puis npm run dev
 
-Loi jakob : Les utilisateurs passent la majeure partie de leur temps sur d'autres sites ou applications, et s'attendent donc à ce que votre interface fonctionne de la même manière que celles qu'ils connaissent déjà (peut etre respectée, il y a un peu de ressemblance)
+Lien du repository : https://github.com/xXAgentMUXx/TP2-React
 
-Loi muller : Une mémoire travaille reste trés restrictive (faire une pagination par pages status : done)
+Toutes les lois : 
 
-Loi fits : Un bouton doit rester proche de l'action souhaité (fais et presque mis en place status : done)
+Voici le choix et bénéfice de l'utilisateur pour chaque loi :
 
-Loi hiks : Le nombre de choxi reste limité (already done mais amélioration du sélecteur)
+Gesalt : La loi de Gesalt a été appliqué sur les concerts qui sont regroupés en légende en fonction des artistes afin que l'utilisateur puissent ne pas avoir un site trop complexe à analyser.
 
-Loi Gestalt : Face à une forme complexe ou ambiguë, le cerveau humain cherche spontanément à l'interpréter de la manière la plus simple, stable et ordonnée possible afin de réduire l'effort cognitif. (Simplication des nombres en entier et aussi l'état pour en ligne hors ligne status : done)
+Fits : La loi de Fits a été appliqué sur les boutons du site, par exemple les boutons des journées ou ceux de la sélection ont été mis cote à cote afin que l'utilisateur ait le bouton a coté de l'action souhaité.
 
-Bonjour je vais avoir un TP j'aurais 2 à 3 heures pour le faire en respectant le responsive react loading skleton et les lois au dessus etc.., Je ne veux pas un contenue fait par IA mais fait par un humain qui prendrait 3 heures pour faire un TP, il ne faut pas que cela soit vraiment fait IA, voici la consigne du TP ci-dessous : 
+Hick : La loi de Hick a été appliqué sur les légendes des artistes afin que l'utilisateur est une description facile est minimaliste de chaque concerts.
+
+Jacob : Le choix de Jacob a été appliqué sur l'ensemble ou la forme du site, ici les concerts sont affichés comme sur la plupart des sites afin que l'utilisateur puissent comprendre notre site comme ceux qu'ils connaissent déja.
+
+Miller : Le choix de Miller a été appliqué sur les concerts ici one limite que l'élement à 7 concerts sur notre site pour éviter d'avoir beaucoup de concert afficher sur une seule page car la capacité de mémoire est limité pour l'utilisateur.
