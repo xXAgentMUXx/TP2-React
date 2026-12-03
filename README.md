@@ -27,7 +27,7 @@ Gesalt : La loi de Gesalt a été appliqué sur les concerts qui sont regroupés
 
 Fits : La loi de Fits a été appliqué sur les boutons du site, par exemple les boutons des journées ou ceux de la sélection ont été mis cote à cote afin que l'utilisateur ait le bouton a coté de l'action souhaité.
 
-Hick : La loi de Hick a été appliqué sur les légendes des artistes afin que l'utilisateur est une description facile est minimaliste de chaque concerts.
+Hick : La loi de Hick a été appliqué sur les légendes des artistes afin que l'utilisateur ait une description facile qui soit minimaliste de chaque concerts.
 
 Jacob : Le choix de Jacob a été appliqué sur l'ensemble ou la forme du site, ici les concerts sont affichés comme sur la plupart des sites afin que l'utilisateur puissent comprendre notre site comme ceux qu'ils connaissent déja.
 
